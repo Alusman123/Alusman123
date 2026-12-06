@@ -1,4 +1,4 @@
-# Hi, I'm Al Usman Jr. 👋
+# Hi, I'm Al Usman👋
 
 ### Full-Time IT Instructor | Software Developer | Full-Stack Developer
 
