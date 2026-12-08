@@ -16,6 +16,6 @@ I'm a Full-Time IT Instructor at **STI College**, proficient in Java Programming
 Software Engineering, System Architecture, Full-Stack Development, and AI Integration.
 
 ### Connect with Me
-[GitHub](https://github.com/Alusman123)
-[portfolio](https://portfolio-alusman.vercel.app/)
-alimansu76@gmail.com
+- [GitHub](https://github.com/Alusman123)
+- [Personal Portfolio](https://portfolio-alusman.vercel.app/)
+- alimansu76@gmail.com
