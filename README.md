@@ -17,3 +17,5 @@ Software Engineering, System Architecture, Full-Stack Development, and AI Integr
 
 ### Connect with Me
 [GitHub](https://github.com/Alusman123)
+[portfolio](https://portfolio-alusman.vercel.app/)
+alimansu76@gmail.com
